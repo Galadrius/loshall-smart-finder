@@ -151,4 +151,4 @@ Protocol details were reconstructed from **Eikon for Android 1.0.7** using JADX,
 
 ## License
 
-**No license has been selected yet.** Add a `LICENSE` file before offering reuse rights to others. Publishing source on GitHub does not by itself grant an open-source license.
+**BSD-3-Clause**
