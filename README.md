@@ -63,7 +63,7 @@ Press the tag's physical button briefly if it is not discoverable, then run:
 python ble_upload_photo_calibrate.py "photo.jpg" --dither --margin 6 --send
 ```
 
-**Note:** The tested script's default photo margin is **10 pixels**. Pass **`--margin 6`** explicitly to use the margin established by calibration. If you later change the script's default to 6, you can omit the option.
+**Note:** The tested script's default photo margin is **4 pixels**.
 
 ### 4. Generate a calibration image
 
