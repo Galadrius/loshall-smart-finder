@@ -1,0 +1,5 @@
+# Bluetooth Low Energy client
+bleak
+
+# PNG/JPEG/BMP/WebP image loading and processing
+Pillow
