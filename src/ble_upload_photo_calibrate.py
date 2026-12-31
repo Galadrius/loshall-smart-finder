@@ -1,6 +1,6 @@
 # SPDX-License-Identifier: BSD-3-Clause
 #
-# Copyright (c) 2026, [Your Name or GitHub Username]
+# Copyright (c) 2026, Galadrius
 #
 # WORLD TAG A2 BLE Image Uploader
 #
