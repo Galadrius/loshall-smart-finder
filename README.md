@@ -121,8 +121,8 @@ For packet structures, GATT UUIDs, CRC, captured responses, evidence levels and 
 
 The [`img/`](img/) folder is intended for photos of the **device**, **packaging** and a **test image displayed on the tag**.
 
-- `img/world-tag-a2-packaging.png`
-- `img/world-tag-a2-display-test.png`
+- [`img/world-tag-a2-packaging.png`](img/world-tag-a2-packaging.png)
+- [`img/world-tag-a2-display-test.png`](img/world-tag-a2-display-test.png)
 
 ## Repository files
 
@@ -133,7 +133,8 @@ loshall-smart-finder/
 ├── ble_upload_photo_calibrate.py
 ├── requirements.txt
 └── img/
-    └── [...].png
+    ├── world-tag-a2-packaging.png
+    └── world-tag-a2-display-test.png
 ```
 
 ## Limitations and safety
