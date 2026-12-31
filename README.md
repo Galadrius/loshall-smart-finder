@@ -152,4 +152,4 @@ Protocol details were reconstructed from **Eikon for Android 1.0.7** using JADX,
 
 ## License
 
-**BSD-3-Clause**
+[**BSD-3-Clause**](LICENCE)
